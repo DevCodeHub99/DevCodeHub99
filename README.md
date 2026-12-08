@@ -137,7 +137,7 @@ Full-stack developer from India 🇮🇳 building web applications, developer ut
 | [`@custom-auth/adapter-resend`](https://www.npmjs.com/package/@custom-auth/adapter-resend) | **Email** — Resend transactional email adapter for magic links | [![npm](https://img.shields.io/npm/v/@custom-auth/adapter-resend?color=cb3837&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@custom-auth/adapter-resend) | [![downloads](https://img.shields.io/npm/dm/@custom-auth/adapter-resend?color=0288d1&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@custom-auth/adapter-resend) |
 | [`@custom-auth/adapter-nodemailer`](https://www.npmjs.com/package/@custom-auth/adapter-nodemailer) | **Email** — Nodemailer SMTP email transport adapter | [![npm](https://img.shields.io/npm/v/@custom-auth/adapter-nodemailer?color=cb3837&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@custom-auth/adapter-nodemailer) | [![downloads](https://img.shields.io/npm/dm/@custom-auth/adapter-nodemailer?color=0288d1&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@custom-auth/adapter-nodemailer) |
 
-🔗 **Explore Organization:** [npmjs.com/org/custom-auth](https://www.npmjs.com/org/custom-auth)
+🔗 **Explore Organization:** [Documentation & Interactive Guide](https://devcodehub99.github.io/custom-auth/) &nbsp;·&nbsp; [GitHub Repo](https://github.com/DevCodeHub99/custom-auth) &nbsp;·&nbsp; [npmjs.com/org/custom-auth](https://www.npmjs.com/org/custom-auth)
 
 ---
 
