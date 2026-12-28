@@ -3,10 +3,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export async function collectMonthlyDownloads(packageNames, fetchImpl = fetch) {
-    const downloadsByPackage = await Promise.all(
+    const results = await Promise.all(
         packageNames.map(async (packageName) => {
             const url = `https://api.npmjs.org/downloads/point/last-month/${encodeURIComponent(packageName)}`;
             const response = await fetchImpl(url);
+            if (response.status === 404) {
+                return { packageName, downloads: 0, missing: true };
+            }
             if (!response.ok) {
                 throw new Error(`npm downloads API returned HTTP ${response.status} for ${packageName}`);
             }
@@ -15,11 +18,14 @@ export async function collectMonthlyDownloads(packageNames, fetchImpl = fetch) {
             if (!Number.isInteger(data.downloads) || data.downloads < 0) {
                 throw new Error(`npm downloads API returned an invalid count for ${packageName}`);
             }
-            return data.downloads;
+            return { packageName, downloads: data.downloads, missing: false };
         })
     );
 
-    return downloadsByPackage.reduce((total, downloads) => total + downloads, 0);
+    return {
+        total: results.reduce((total, result) => total + result.downloads, 0),
+        missing: results.filter((result) => result.missing).map((result) => result.packageName)
+    };
 }
 
 export function createDownloadsBadge(totalDownloads) {
@@ -57,10 +63,15 @@ async function updateBadge() {
         throw new Error(`No packages found in ${packagesDirectory}`);
     }
 
-    const totalDownloads = await collectMonthlyDownloads(packageNames);
+    const { total, missing } = await collectMonthlyDownloads(packageNames);
     await fs.mkdir(path.dirname(badgeFile), { recursive: true });
-    await fs.writeFile(badgeFile, `${JSON.stringify(createDownloadsBadge(totalDownloads), null, 2)}\n`);
-    console.log(`Updated aggregate monthly downloads for ${packageNames.length} packages: ${totalDownloads}.`);
+    await fs.writeFile(badgeFile, `${JSON.stringify(createDownloadsBadge(total), null, 2)}\n`);
+    console.log(
+        `Updated aggregate monthly downloads from ${packageNames.length - missing.length} published packages: ${total}.`
+    );
+    if (missing.length > 0) {
+        console.warn(`Skipped unpublished npm packages: ${missing.join(', ')}`);
+    }
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {

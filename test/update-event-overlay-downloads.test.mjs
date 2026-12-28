@@ -5,7 +5,7 @@ import {
 } from '../scripts/update-event-overlay-downloads.mjs';
 
 const requestedUrls = [];
-const total = await collectMonthlyDownloads(
+const result = await collectMonthlyDownloads(
     ['@event-overlay/core', '@event-overlay/holi'],
     async (url) => {
         requestedUrls.push(url);
@@ -18,8 +18,8 @@ const total = await collectMonthlyDownloads(
     }
 );
 
-assert.equal(total, 509);
-assert.deepEqual(createDownloadsBadge(total), {
+assert.deepEqual(result, { total: 509, missing: [] });
+assert.deepEqual(createDownloadsBadge(result.total), {
     schemaVersion: 1,
     label: '@event-overlay',
     message: '509/month',
@@ -29,6 +29,14 @@ assert.deepEqual(createDownloadsBadge(total), {
 });
 assert.equal(requestedUrls.length, 2);
 assert.ok(requestedUrls.every((url) => url.includes('%40event-overlay%2F')));
+
+assert.deepEqual(
+    await collectMonthlyDownloads(['@event-overlay/unpublished'], async () => ({
+        ok: false,
+        status: 404
+    })),
+    { total: 0, missing: ['@event-overlay/unpublished'] }
+);
 
 await assert.rejects(
     collectMonthlyDownloads(['@event-overlay/core'], async () => ({ ok: false, status: 503 })),
