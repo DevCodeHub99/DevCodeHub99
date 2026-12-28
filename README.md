@@ -142,18 +142,20 @@ Full-stack developer from India 🇮🇳 building web applications, developer ut
 ---
 
 ### 🎆 The `@event-overlay` Suite
-> Canvas-based visual celebration overlays for web applications.
+> A zero-dependency Canvas 2D toolkit for adding seasonal celebrations to React, Next.js, and vanilla JavaScript apps.
 
-[![NPM Org](https://img.shields.io/badge/npm%20org-@event--overlay%20(4%20packages)-cb3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/org/event-overlay)
+**One shared engine. 20 opt-in event themes.** Install only what you need, or use the core registry to explore the full collection.
 
-| Package | Role & Description | Version | Monthly Downloads |
-| :--- | :--- | :---: | :---: |
-| [`@event-overlay/core`](https://www.npmjs.com/package/@event-overlay/core) | **Core** — Canvas overlay engine with zero external dependencies | [![npm](https://img.shields.io/npm/v/@event-overlay/core?color=cb3837&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@event-overlay/core) | [![downloads](https://img.shields.io/npm/dm/@event-overlay/core?color=0288d1&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@event-overlay/core) |
-| [`@event-overlay/diwali`](https://www.npmjs.com/package/@event-overlay/diwali) | **Theme** — 🪔 Diwali celebration animation with fireworks effects | [![npm](https://img.shields.io/npm/v/@event-overlay/diwali?color=cb3837&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@event-overlay/diwali) | [![downloads](https://img.shields.io/npm/dm/@event-overlay/diwali?color=0288d1&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@event-overlay/diwali) |
-| [`@event-overlay/holi`](https://www.npmjs.com/package/@event-overlay/holi) | **Theme** — 🎨 Holi celebration animation with color particle effects | [![npm](https://img.shields.io/npm/v/@event-overlay/holi?color=cb3837&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@event-overlay/holi) | [![downloads](https://img.shields.io/npm/dm/@event-overlay/holi?color=0288d1&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@event-overlay/holi) |
-| [`@event-overlay/independence-day`](https://www.npmjs.com/package/@event-overlay/independence-day) | **Theme** — 🇮🇳 Indian Independence Day celebration banner animation | [![npm](https://img.shields.io/npm/v/@event-overlay/independence-day?color=cb3837&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@event-overlay/independence-day) | [![downloads](https://img.shields.io/npm/dm/@event-overlay/independence-day?color=0288d1&labelColor=21262d&logo=npm&logoColor=white&style=flat-square)](https://www.npmjs.com/package/@event-overlay/independence-day) |
+| Suite layer | What it offers |
+| :--- | :--- |
+| **Core** | Lightweight Canvas engine, shared controls, and a custom event registry |
+| **Theme packages** | 20 modular celebrations, available individually or through the core bundle |
+| **Production-ready UX** | Reduced-motion support, pause/dismiss controls, and non-interactive overlays |
 
-🔗 **Explore Organization:** [npmjs.com/org/event-overlay](https://www.npmjs.com/org/event-overlay)
+[![npm version](https://img.shields.io/npm/v/@event-overlay/core?color=cb3837&label=@event-overlay/core&style=flat-square)](https://www.npmjs.com/package/@event-overlay/core)
+[![npm downloads](https://img.shields.io/npm/dm/@event-overlay/core?color=0288d1&style=flat-square)](https://www.npmjs.com/package/@event-overlay/core)
+
+🔗 **Explore:** [Live demo](https://devcodehub99.github.io/event-overlay/) · [Full package catalog](https://github.com/DevCodeHub99/event-overlay#packages) · [npm organization](https://www.npmjs.com/org/event-overlay)
 
 ---
 
