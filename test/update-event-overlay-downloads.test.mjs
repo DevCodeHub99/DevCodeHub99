@@ -1,8 +1,24 @@
 import assert from 'node:assert/strict';
 import {
     collectMonthlyDownloads,
-    createDownloadsBadge
+    createDownloadsBadge,
+    discoverPackageNames
 } from '../scripts/update-event-overlay-downloads.mjs';
+
+const discovered = await discoverPackageNames(async (url) => {
+    assert.equal(url, 'https://registry.npmjs.org/-/org/event-overlay/package');
+    return {
+        ok: true,
+        async json() {
+            return {
+                '@event-overlay/holi': 'write',
+                '@event-overlay/core': 'write',
+                'unrelated/package': 'write'
+            };
+        }
+    };
+});
+assert.deepEqual(discovered, ['@event-overlay/core', '@event-overlay/holi']);
 
 const requestedUrls = [];
 const result = await collectMonthlyDownloads(
