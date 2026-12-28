@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/@custom-auth/core"><img src="https://img.shields.io/npm/dt/@custom-auth/core?label=custom--auth+downloads&style=flat-square&color=00ADB5&logo=npm&logoColor=white" alt="custom-auth downloads" /></a>
   &nbsp;
-  <a href="https://www.npmjs.com/package/@event-overlay/core"><img src="https://img.shields.io/npm/dt/@event-overlay/core?label=event--overlay+downloads&style=flat-square&color=CB3837&logo=npm&logoColor=white" alt="event-overlay downloads" /></a>
+  <a href="https://www.npmjs.com/org/event-overlay"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FDevCodeHub99%2FDevCodeHub99%2Foutput%2Fevent-overlay-downloads.json" alt="Monthly @event-overlay downloads across all packages" /></a>
   &nbsp;
   <a href="https://dev.to/devcodehub99"><img src="https://img.shields.io/badge/DEV.to-Articles-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" alt="dev.to articles" /></a>
   &nbsp;
@@ -153,7 +153,7 @@ Full-stack developer from India 🇮🇳 building web applications, developer ut
 | **Production-ready UX** | Reduced-motion support, pause/dismiss controls, and non-interactive overlays |
 
 [![npm version](https://img.shields.io/npm/v/@event-overlay/core?color=cb3837&label=@event-overlay/core&style=flat-square)](https://www.npmjs.com/package/@event-overlay/core)
-[![npm downloads](https://img.shields.io/npm/dm/@event-overlay/core?color=0288d1&style=flat-square)](https://www.npmjs.com/package/@event-overlay/core)
+[![npm downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FDevCodeHub99%2FDevCodeHub99%2Foutput%2Fevent-overlay-downloads.json)](https://www.npmjs.com/org/event-overlay)
 
 🔗 **Explore:** [Live demo](https://devcodehub99.github.io/event-overlay/) · [Full package catalog](https://github.com/DevCodeHub99/event-overlay#packages) · [npm organization](https://www.npmjs.com/org/event-overlay)
 

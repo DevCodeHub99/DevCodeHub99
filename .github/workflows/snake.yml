@@ -8,18 +8,34 @@ on:
     branches:
       - main
 
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-generated-assets
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: DevCodeHub99/event-overlay
+          ref: main
+          path: event-overlay
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Generate combined npm download badge
+        run: node scripts/update-event-overlay-downloads.mjs event-overlay/packages dist/event-overlay-downloads.json
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
